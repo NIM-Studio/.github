@@ -356,8 +356,6 @@ Questions concerning:
 
 should be directed to the official NIM Studio contact channel.
 
-A public contact address will be added here once confirmed.
-
 ---
 
 <div align="center">
