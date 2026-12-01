@@ -19,30 +19,6 @@
   <img src="https://img.shields.io/badge/REPRODUCIBLE-BY%20DESIGN-00A8B8?style=flat-square" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/NIM-Studio/nim-studio/actions/workflows/checks.yml">
-    <img src="https://github.com/NIM-Studio/nim-studio/actions/workflows/checks.yml/badge.svg" />
-  </a>
-  <a href="https://github.com/NIM-Studio/nim-studio/actions/workflows/build.yml">
-    <img src="https://github.com/NIM-Studio/nim-studio/actions/workflows/build.yml/badge.svg" />
-  </a>
-  <a href="https://github.com/NIM-Studio/nim-studio/actions/workflows/release.yml">
-    <img src="https://github.com/NIM-Studio/nim-studio/actions/workflows/release.yml/badge.svg" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PyPI-distribution-3775A9?style=flat-square&logo=pypi&logoColor=white" />
-  <a href="https://github.com/NIM-Studio/nim-studio/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/License-GPL--3.0--only-5A3BFF?style=flat-square&logo=gnu&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Codecov-coverage-F01F7A?style=flat-square&logo=codecov&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ruff-code%20quality-7668B5?style=flat-square&logo=ruff&logoColor=white" />
-  <a href="https://nim-studio.readthedocs.io/">
-    <img src="https://img.shields.io/badge/Docs-Read%20the%20Docs-1682D4?style=flat-square&logo=readthedocs&logoColor=white" />
-  </a>
-</p>
-
 <div align="center">
 
   <a href="https://github.com/NIM-Studio/nim-studio"><strong>Source Code</strong></a> ·
