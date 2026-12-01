@@ -39,8 +39,6 @@ NIM Studio integrates research-project organization, BIDS-aligned dataset prepar
 
 > **Make research-data operations explicit, reviewable and reproducible while keeping research data under the user's control.**
 
-
-
 <p align="center">
     <a href="https://github.com/NIM-Studio/nim-studio">
     <img src="https://img.shields.io/badge/REPOSITORY-24292F?style=for-the-badge&logo=github&logoColor=white"
@@ -52,6 +50,10 @@ NIM Studio integrates research-project organization, BIDS-aligned dataset prepar
   </a>
 </p>
 
+
+## Important
+
+We recommend waiting for the First Release Version planned in January 2027, as this is currently a Beta Version for internal testing.**
 
 ---
 
