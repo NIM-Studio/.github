@@ -53,7 +53,7 @@ NIM Studio integrates research-project organization, BIDS-aligned dataset prepar
 
 ## Important
 
-We recommend waiting for the First Release Version planned in January 2027, as this is currently a Beta Version for internal testing.**
+We recommend waiting for the First Release Version planned in January 2027, as this is currently a Beta Version for internal testing.
 
 ---
 
