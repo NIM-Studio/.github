@@ -101,7 +101,7 @@ For separate commercial licensing arrangements outside the permissions and oblig
 Alternative licensing arrangements are subject to approval by the relevant rights holders. Commercial use permitted by the GPL does not require separate authorization.
 
 [Licence](https://github.com/NIM-Studio/nim-studio/blob/main/LICENSE) ·
-[Rights Notice](https://github.com/NIM-Studio/nim-studio/blob/main/RIGHTS.md) ·
+[Rights Notice](https://github.com/NIM-Studio/nim-studio/blob/main/legal/RIGHTS.md) ·
 [Citation](https://github.com/NIM-Studio/nim-studio/blob/main/CITATION.cff)
 
 ---
